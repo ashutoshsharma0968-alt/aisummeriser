@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Summarizer Pro+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<div class="container">
+
+  <div class="top-bar">
+    <h1>🤖 AI Summarizer</h1>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <!-- Drag Drop -->
+  <div class="drop-zone" id="dropZone">
+    <p id="dropText">Drag & Drop or Click</p>
+    <input type="file" id="fileInput">
+  </div>
+
+  <!-- File Preview -->
+  <p id="fileName"></p>
+
+  <!-- Language -->
+  <select id="language">
+    <option>English</option>
+    <option>Hindi</option>
+    <option>Spanish</option>
+  </select>
+
+  <!-- Buttons -->
+  <div class="btn-group">
+    <button onclick="processFile()">Summarize</button>
+    <button onclick="clearFile()">Clear</button>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-bar">
+    <div id="progress"></div>
+  </div>
+
+  <!-- Output -->
+  <ul id="summaryList"></ul>
+
+  <!-- Actions -->
+  <div class="btn-group">
+    <button onclick="copySummary()">Copy</button>
+    <button onclick="downloadPDF()">Download</button>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
